@@ -1,0 +1,94 @@
+/* Live Weather Dashboard Styles */
+
+/* General page style */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Weather dashboard container */
+.weather-dashboard {
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  margin: 80px auto;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Title styling */
+.weather-dashboard h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* Input box styling */
+input {
+  padding: 10px;
+  width: 80%;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Button styling */
+button {
+  background-color: #ffb347;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #ffcc33;
+  transform: scale(1.05);
+}
+
+/* Weather info section */
+.weather-info {
+  margin-top: 20px;
+}
+
+/* Weather city name */
+.weather-info h2 {
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+/* Weather details (temperature, humidity, etc.) */
+.weather-info p {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+/* Weather icon style */
+.icon img {
+  width: 100px;
+  height: 100px;
+  margin-top: 10px;
+}
+
+/* Responsive design for mobile screens */
+@media screen and (max-width: 480px) {
+  .weather-dashboard {
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+  }
+
+  input {
+    width: 90%;
+  }
+}
